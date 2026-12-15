@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="100%" height="100%" fill="#f5ecd7"/>
+<text x="410" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#3d2c18">ARA 524 Carreira — funil de candidaturas</text>
+<text x="410" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#7a5c33">10 candidaturas da demo · taxa de resposta 70,0% · gerado pelo próprio código</text>
+<text x="170" y="106" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3d2c18">aplicada</text>
+<rect x="182" y="84" width="520.0" height="32" fill="#7a4a2b"/>
+<text x="710.0" y="106" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#3d2c18">10</text>
+<text x="170" y="156" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3d2c18">triagem</text>
+<rect x="182" y="134" width="364.0" height="32" fill="#96603a"/>
+<text x="554.0" y="156" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#3d2c18">7</text>
+<text x="170" y="206" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3d2c18">entrevista</text>
+<rect x="182" y="184" width="260.0" height="32" fill="#b3794a"/>
+<text x="450.0" y="206" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#3d2c18">5</text>
+<text x="170" y="256" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3d2c18">final</text>
+<rect x="182" y="234" width="104.0" height="32" fill="#2e6f5e"/>
+<text x="294.0" y="256" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#3d2c18">2</text>
+<text x="170" y="306" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3d2c18">oferta</text>
+<rect x="182" y="284" width="52.0" height="32" fill="#b3402e"/>
+<text x="242.0" y="306" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#3d2c18">1</text>
+<text x="410" y="348" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#7a5c33">quantas candidaturas alcançaram cada etapa</text>
+</svg>
