@@ -1,0 +1,18 @@
+[package]
+name = "ara524"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 524 Carreira — pasta de portfólio local: currículo, vagas, funil de candidaturas e entrevistas, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara524"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara524"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
