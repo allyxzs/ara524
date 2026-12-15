@@ -1,0 +1,82 @@
+[
+  {
+    "aplicada_em": "2026-11-20",
+    "cargo": "Desenvolvedora Backend Pleno",
+    "empresa": "Banco Aurora",
+    "etapa": "entrevista",
+    "status": "ativa",
+    "ultima_interacao": "2026-12-12"
+  },
+  {
+    "aplicada_em": "2026-11-25",
+    "cargo": "Engenheira de Plataforma",
+    "empresa": "LogiTech",
+    "etapa": "triagem",
+    "status": "ativa",
+    "ultima_interacao": "2026-12-01"
+  },
+  {
+    "aplicada_em": "2026-12-08",
+    "cargo": "Desenvolvedora Full-stack",
+    "empresa": "Saúde Digital Vida",
+    "etapa": "aplicada",
+    "status": "ativa",
+    "ultima_interacao": "2026-12-08"
+  },
+  {
+    "aplicada_em": "2026-12-10",
+    "cargo": "Engenheira de Dados Júnior",
+    "empresa": "Dados & Cia",
+    "etapa": "aplicada",
+    "status": "ativa",
+    "ultima_interacao": "2026-12-10"
+  },
+  {
+    "aplicada_em": "2026-11-05",
+    "cargo": "Desenvolvedora Backend",
+    "empresa": "VarejoMax",
+    "etapa": "final",
+    "status": "ativa",
+    "ultima_interacao": "2026-12-14"
+  },
+  {
+    "aplicada_em": "2026-10-28",
+    "cargo": "Desenvolvedora Python",
+    "empresa": "Fintech Ponte",
+    "etapa": "oferta",
+    "status": "oferta",
+    "ultima_interacao": "2026-12-13"
+  },
+  {
+    "aplicada_em": "2026-11-02",
+    "cargo": "Desenvolvedora de Software",
+    "empresa": "AgroDados",
+    "etapa": "entrevista",
+    "status": "rejeitada",
+    "ultima_interacao": "2026-11-28"
+  },
+  {
+    "aplicada_em": "2026-11-10",
+    "cargo": "Desenvolvedora Backend",
+    "empresa": "Educa+",
+    "etapa": "triagem",
+    "status": "rejeitada",
+    "ultima_interacao": "2026-11-24"
+  },
+  {
+    "aplicada_em": "2026-11-15",
+    "cargo": "Desenvolvedora Web",
+    "empresa": "Turismo Livre",
+    "etapa": "aplicada",
+    "status": "rejeitada",
+    "ultima_interacao": "2026-12-05"
+  },
+  {
+    "aplicada_em": "2026-11-18",
+    "cargo": "Analista de Sistemas",
+    "empresa": "Seguradora Horizonte",
+    "etapa": "entrevista",
+    "status": "ativa",
+    "ultima_interacao": "2026-12-03"
+  }
+]

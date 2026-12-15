@@ -1,0 +1,61 @@
+{
+  "habilidades": [
+    "Python",
+    "Go",
+    "SQL",
+    "Docker",
+    "Git",
+    "testes automatizados",
+    "APIs REST",
+    "Linux"
+  ],
+  "vagas": [
+    {
+      "cargo": "Desenvolvedora Backend Pleno",
+      "empresa": "Banco Aurora",
+      "requisitos": [
+        "Python",
+        "APIs REST",
+        "SQL",
+        "Docker",
+        "testes automatizados",
+        "Kafka"
+      ]
+    },
+    {
+      "cargo": "Engenheira de Plataforma",
+      "empresa": "LogiTech",
+      "requisitos": [
+        "Go",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Git"
+      ]
+    },
+    {
+      "cargo": "Desenvolvedora Full-stack",
+      "empresa": "Saúde Digital Vida",
+      "requisitos": [
+        "Python",
+        "SQL",
+        "APIs REST",
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "cargo": "Engenheira de Dados Júnior",
+      "empresa": "Dados & Cia",
+      "requisitos": [
+        "Python",
+        "SQL",
+        "Git",
+        "Airflow",
+        "Spark",
+        "dbt"
+      ]
+    }
+  ]
+}

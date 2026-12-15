@@ -1,0 +1,26 @@
+Marina Duarte — Desenvolvedora de Software
+marina.duarte@exemplo.com · (11) 98765-4321 · São Paulo, SP
+
+Resumo
+Desenvolvedora com 6 anos de experiência em sistemas web e automação de
+processos, com foco em qualidade, testes e entrega contínua.
+
+Experiência
+- Desenvolvi API de pagamentos que processa 40 mil transações por dia
+- Reduzi o tempo de build do CI de 18 para 6 minutos
+- Liderei migração de 12 serviços para contêineres sem downtime
+- Automatizei relatórios semanais, economizando 5 horas da equipe
+- Implementei testes automatizados elevando a cobertura para 87%
+- Participei de reuniões de planejamento e revisões de código
+- Atendi chamados de suporte interno da área comercial
+- Otimizei consultas SQL, cortando o tempo de resposta em 63%
+
+Formação
+- Bacharelado em Ciência da Computação — USP (2019)
+- Pós-graduação em Engenharia de Software — PUC-SP (2022)
+
+Habilidades
+Python, Go, SQL, Docker, Git, testes automatizados, APIs REST, Linux
+
+Idiomas
+Português nativo, inglês avançado (leitura e conversação)
